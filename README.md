@@ -5,13 +5,13 @@
 ## 📚 What's Inside
 
 - **236 Python files** (`001_*.py` … `236_*.py`), one per problem.
-- Each file has a docstring with the **Question**, **Sample Input/Output**, **Expected Time/Space Complexity**, and **all meaningful Approaches** (with their complexities).
+- Each file is a practice prompt. Read the examples and compare the suggested approaches before writing a solution.
 - A complete **[`000_Python_DSA_Guide.md`](000_Python_DSA_Guide.md)** — an 18-section modern Python reference (data structures, `collections`, `heapq`, `bisect`, `itertools`, bit manipulation, Big-O tables, common patterns, and pitfalls).
-- An indexed **[`000_list.md`](000_list.md)** with every problem hyperlinked and grouped by category.
+- An indexed **[`000_list.MD`](000_list.MD)** with every problem hyperlinked and grouped by category.
 
 ## 🗂️ Categories
 
-Open [`000_list.md`](000_list.md) for the full hyperlinked table of contents, or jump straight to a category:
+Open [`000_list.MD`](000_list.MD) for the full hyperlinked table of contents, or use the category counts below to plan your practice.
 
 - **Basic Math + Warmup** (11 problems)
 - **Arrays Basics** (13 problems)
@@ -46,7 +46,7 @@ Open [`000_list.md`](000_list.md) for the full hyperlinked table of contents, or
 
 ## 🚀 How to Use
 
-1. Open [`000_list.md`](000_list.md) and pick a problem.
+1. Open [`000_list.MD`](000_list.MD) and pick a problem.
 2. Click the link to open the `.py` file.
 3. Read the **Question**, **sample I/O**, and **Approaches** in the docstring.
 4. Implement your solution below the docstring.
